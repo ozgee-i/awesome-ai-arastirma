@@ -23,7 +23,7 @@
 ## 📑 İçindekiler
 
 - 🔎 [Bölüm #01: Kaynak Bulma](#bolum-01)
-- 🕸️ [Bölüm #02: Atıf Haritası](#bolum-02) *(Yakında)*
+- 🕸️ [Bölüm #02: Atıf Haritası](#bolum-02)
 - 🎧 [Bölüm #03: Makale Okuma](#bolum-03) *(Yakında)*
 - ✅ [Bölüm #04: Atıf Güvenilirliği](#bolum-04) *(Yakında)*
 - ✍️ [Bölüm #05: Akademik Yazım](#bolum-05) *(Yakında)*
@@ -54,7 +54,18 @@
 
 ## 🕸️ Bölüm #02: Atıf Haritası
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[Connected Papers](https://www.connectedpapers.com)** | 🟡 | Bir makale verin; benzer çalışmaları tek bir grafikte toplar. Büyük daireler çok atıf alan, koyu renkler daha yeni makaleler. Ücretsiz planda ayda 5 grafik. |
+| **[ResearchRabbit](https://www.researchrabbit.ai)** | 🟡 | Bir makaleyle başlayın; atıf ağını açar ve eklediğiniz her makaleyle önerilerini geliştirir. Ücretsiz planda en fazla 50 başlangıç makalesi. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[Litmaps](https://www.litmaps.com)** | 🟡 | Makaleleri atıf bağlantılarına göre, tarih eksenli bir harita üzerinde gösteren literatür keşif aracı. |
+
+> 💡 Benzer görünen her makale tezinizle ilgili olmayabilir; özetini okumadan kaynakçanıza eklemeyin.
 
 <a id="bolum-03"></a>
 
