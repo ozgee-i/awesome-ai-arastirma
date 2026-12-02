@@ -24,7 +24,7 @@
 
 - 🔎 [Bölüm #01: Kaynak Bulma](#bolum-01)
 - 🕸️ [Bölüm #02: Atıf Haritası](#bolum-02)
-- 🎧 [Bölüm #03: Makale Okuma](#bolum-03) *(Yakında)*
+- 🎧 [Bölüm #03: Makale Okuma](#bolum-03)
 - ✅ [Bölüm #04: Atıf Güvenilirliği](#bolum-04) *(Yakında)*
 - ✍️ [Bölüm #05: Akademik Yazım](#bolum-05) *(Yakında)*
 - 📎 [Bölüm #06: Kaynakça Yönetimi](#bolum-06) *(Yakında)*
@@ -71,7 +71,18 @@
 
 ## 🎧 Bölüm #03: Makale Okuma
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[NotebookLM](https://notebooklm.google.com)** | 🟢 | Google'ın yapay zeka aracı; PDF, makale veya notlarınızı yükleyin, soru sorun ya da iki sunuculu bir podcast'e dönüştürün. |
+| **[SciSpace](https://typeset.io)** | 🟡 | Makaleyi yükleyin, anlamadığınız cümlenin üzerine tıklayın; AI basit dilde açıklar. Ücretsiz planda günlük soru sınırlı. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[Scholarcy](https://www.scholarcy.com)** | 🟡 | Makaleleri özet kartlarına dönüştürür; anahtar kavramları, bulguları ve referansları çıkarır. |
+
+> 💡 AI özetleri okuma sürenizi kısaltır ama asıl makaleyi tamamen atlamayın; nüanslar kaybolabilir.
 
 <a id="bolum-04"></a>
 
