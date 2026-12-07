@@ -25,7 +25,7 @@
 - 🔎 [Bölüm #01: Kaynak Bulma](#bolum-01)
 - 🕸️ [Bölüm #02: Atıf Haritası](#bolum-02)
 - 🎧 [Bölüm #03: Makale Okuma](#bolum-03)
-- ✅ [Bölüm #04: Atıf Güvenilirliği](#bolum-04) *(Yakında)*
+- ✅ [Bölüm #04: Atıf Güvenilirliği](#bolum-04)
 - ✍️ [Bölüm #05: Akademik Yazım](#bolum-05) *(Yakında)*
 - 📎 [Bölüm #06: Kaynakça Yönetimi](#bolum-06) *(Yakında)*
 - 📊 [Bölüm #07: Veri Analizi](#bolum-07) *(Yakında)*
@@ -88,7 +88,12 @@
 
 ## ✅ Bölüm #04: Atıf Güvenilirliği
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[Semantic Scholar](https://www.semanticscholar.org)** | 🟢 | Atıfların neden yapıldığını (arka plan, yöntem, sonuç) gösterir ve "çok etkili" atıfları işaretler. |
+| **[Scite](https://scite.ai)** | 🔴 | Makaleyi alıntılayan cümleleri destekleyen, karşı çıkan ve bahseden diye ayırır. Ücretli; yeni bireysel abonelere 7 günlük deneme var, öğrenciler indirim kodu talep edebilir. |
+
+> 💡 Bu sınıflandırmalar otomatik yapılır ve hatalı olabilir. Önemli bir kaynağı tezine eklemeden önce alıntılayan çalışmalara kendin de göz at.
 
 <a id="bolum-05"></a>
 
