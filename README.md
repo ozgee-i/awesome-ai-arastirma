@@ -26,7 +26,7 @@
 - 🕸️ [Bölüm #02: Atıf Haritası](#bolum-02)
 - 🎧 [Bölüm #03: Makale Okuma](#bolum-03)
 - ✅ [Bölüm #04: Atıf Güvenilirliği](#bolum-04)
-- ✍️ [Bölüm #05: Akademik Yazım](#bolum-05) *(Yakında)*
+- ✍️ [Bölüm #05: Akademik Yazım](#bolum-05)
 - 📎 [Bölüm #06: Kaynakça Yönetimi](#bolum-06) *(Yakında)*
 - 📊 [Bölüm #07: Veri Analizi](#bolum-07) *(Yakında)*
 - 🖼️ [Bölüm #08: Sunum ve Diyagram](#bolum-08) *(Yakında)*
@@ -99,7 +99,19 @@
 
 ## ✍️ Bölüm #05: Akademik Yazım
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[Paperpal](https://paperpal.com)** | 💛 | Word'ün içinde dil ve akademik üslup önerileri verir; göndermeden önce makaleni kontrol listesinden geçirir. Ücretsiz planda ayda 200 dil önerisi. |
+| **[Writefull](https://www.writefull.com)** | 💛 | Bilimsel makalelerle eğitilmiş dil modeli; günlük dilde yazdığın İngilizce cümleyi akademik dile taşır. Word ve Overleaf eklentisi var. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[Trinka](https://www.trinka.ai)** | 💛 | Akademik ve teknik İngilizce için dil bilgisi ve üslup kontrolü. Ücretsiz planda ayda 5.000 kelime. |
+| **[QuillBot](https://quillbot.com)** | 💛 | Kendi yazdığın cümleyi daha akıcı hâle getirmek için yeniden ifade aracı. Ücretsiz sürümde bir seferde 125 kelime. |
+
+> 💡 Bu araçlar kendi yazdığın metni daha akıcı ve akademik hâle getirmek içindir. Fikir ve içerik senin; her öneriyi kabul etmeden önce anlamın korunduğunu kontrol et.
 
 <a id="bolum-06"></a>
 
